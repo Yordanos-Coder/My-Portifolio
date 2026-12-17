@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#6C5CE7"/>
+      <stop offset="1" stop-color="#00BFA6"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1">
+      <stop offset="0" stop-color="#FF7675"/>
+      <stop offset="1" stop-color="#FD79A8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft geometric background shapes -->
+  <rect width="800" height="800" rx="40" fill="url(#g1)" opacity="0.06"/>
+  <g transform="translate(120,120) scale(0.9)">
+    <path d="M420 80 C360 40, 320 40, 260 80 C200 120, 140 120, 80 80 L80 420 C140 460, 200 460, 260 420 C320 380, 360 380, 420 420 Z" fill="url(#g2)" opacity="0.08"/>
+  </g>
+
+  <!-- Stylized student with laptop -->
+  <g transform="translate(160,160) scale(0.9)">
+    <!-- Head -->
+    <circle cx="240" cy="120" r="48" fill="#FFECD1"/>
+    <!-- Hair -->
+    <path d="M200 100 C220 60, 300 60, 320 100 C300 90, 260 92, 240 96 C220 92, 200 94, 200 100 Z" fill="#2D3748"/>
+    <!-- Body -->
+    <rect x="180" y="160" width="120" height="120" rx="18" fill="#3B82F6" opacity="0.95"/>
+    <!-- Laptop -->
+    <g transform="translate(40,220)">
+      <rect x="0" y="0" width="280" height="14" rx="3" fill="#0f172a"/>
+      <rect x="0" y="14" width="280" height="140" rx="10" fill="#0f172a"/>
+      <rect x="12" y="26" width="256" height="96" rx="6" fill="#0b1220"/>
+      <!-- Code lines -->
+      <rect x="28" y="38" width="180" height="8" rx="4" fill="#7C3AED"/>
+      <rect x="28" y="54" width="140" height="8" rx="4" fill="#00D4AA"/>
+      <rect x="28" y="70" width="200" height="8" rx="4" fill="#FFD166"/>
+    </g>
+
+    <!-- Decorative network lines -->
+    <g stroke="#ffffff" stroke-opacity="0.6" stroke-width="2" fill="none">
+      <path d="M20 40 L60 10 L120 40 L160 20 L220 60" stroke-opacity="0.08"/>
+      <circle cx="60" cy="10" r="4" fill="#fff" opacity="0.1"/>
+      <circle cx="120" cy="40" r="4" fill="#fff" opacity="0.1"/>
+    </g>
+  </g>
+
+</svg>
